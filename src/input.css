@@ -4,6 +4,7 @@
 
 @theme {
   --color-anthracite: #25282b;
-  --color-toto: red;
   --font-manrope: "Manrope", sans-serif;
 }
+
+@source "../*.html";
